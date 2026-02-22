@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        
+        <label for="name">name</label>
+        <input type="text" id="name" name="fullname"required >
+        <br>
+        <br>
+        <label for="email">email</label>
+        <input type="email" name="email"  id="email" placeholder="abc@gmail.com" required>
+
+        <br>
+        <br>
+        <label for="password">password</label>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <br>
+        <label >gender</label>
+        <br>
+        <input type="radio" name="gender" value="male" id="male">
+        <label for="male">male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">female</label>
+        <input type="radio" name="gender" value="others" id="others">
+        <label for="others">others</label>
+        <br>
+        <br>
+        <label for="dob">D O B</label>
+        <input type="date" name="dob" id="dob">
+        <br>
+        <br>
+        <label for="address">address</label>
+        <textarea name="address" id="address"></textarea>
+        <br>
+        <br>
+        <label >hobbies</label>
+        <input type="checkbox" name="hobbies[]" value="study" id="study">
+        <label for="study">study</label>
+        <input type="checkbox" name="hobbies[]" value="singing" id="singing">
+        <label for="singing">singing</label>
+        <input type="checkbox" name="hobbies[]" value="dancing" id="dance">
+        <label for="dance">dancing</label>
+        <br>
+        <br>
+        <button type="submit">Click me for submit</button>
+
+    </form>
+    
+</body>
+</html>
