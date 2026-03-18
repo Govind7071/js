@@ -26,3 +26,6 @@ console.log(str4.slice(-7,-2));
 
 console.log(str4.substring(7,11));   //negative index is not allowed  
 
+for (let i of str1){
+    console.log(i);
+}
